@@ -1,0 +1,5 @@
+Create a piezo harvesting electric circuit 
+with AC-DC conversion and voltage regulation 
+to power a low-power sensor from vibrations or footsteps 
+
+Piezo electric energy harvesting , piezo electric effect 
