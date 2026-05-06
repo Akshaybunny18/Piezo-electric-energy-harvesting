@@ -12,8 +12,8 @@ Course project on harvesting footstep energy using piezoelectric discs. Full tec
 
 ## Media
 
-- YouTube demo: <https://youtube.com/shorts/Sa6dRdCExYg?si=glMK5QUUb20Tgc6F>
-- Drive backup: <https://docs.google.com/presentation/d/1JY4Z2mQx9mVYudNbvhldC5qmwjUs3DH0/edit?usp=sharing&ouid=108089565669065889140&rtpof=true&sd=true>
+- [YouTube demo](https://youtube.com/shorts/Sa6dRdCExYg?si=glMK5QUUb20Tgc6F)
+- [Drive link video](https://docs.google.com/presentation/d/1JY4Z2mQx9mVYudNbvhldC5qmwjUs3DH0/edit?usp=sharing&ouid=108089565669065889140&rtpof=true&sd=true)
 
 
 
